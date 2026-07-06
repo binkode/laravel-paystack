@@ -1,3 +1,4 @@
 /vendor
-.env
 .phpunit.result.cache
+config.bat
+node_modules
